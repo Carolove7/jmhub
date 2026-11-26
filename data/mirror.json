@@ -12,7 +12,7 @@
     "https://comic18j-susu.com"
   ],
   "flow1": [
-    "https://comic18j-nico.work"
+    "https://comic18j-bubu.com"
   ],
   "flow2": [
     "https://comic18j-neo.com"
@@ -24,7 +24,7 @@
       "status": 301,
       "redirect_to": "https://18comic.vip/"
     },
-    "https://comic18j-nico.work": {
+    "https://comic18j-bubu.com": {
       "safe": false,
       "ok": false,
       "status": 301,
@@ -37,5 +37,5 @@
       "redirect_to": "https://18comic.vip/"
     }
   },
-  "updated_at": "2026-11-12T08:18:02Z"
+  "updated_at": "2026-11-26T10:50:56Z"
 }
