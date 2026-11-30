@@ -1,41 +1,25 @@
 {
   "source": "https://jmcomicmi.net/",
-  "global": [
-    "https://18comic.vip",
-    "https://18comic.ink"
-  ],
+  "global": [],
   "southeast_asia": [
-    "https://jmcomic-zzz.one",
-    "https://jmcomic-zzz.org"
+    "http://jm1404.jmcdnn.nematode.cn/a/651639?wtpQ"
   ],
   "china": [
-    "https://comic18j-fufi.com"
+    "http://jm1404.jmcdnn.nematode.cn/a/651639?wtpQ"
   ],
   "flow1": [
-    "https://comic18j-bubu.com"
+    "http://jm1404.jmcdnn.nematode.cn/a/651639?wtpQ"
   ],
   "flow2": [
-    "https://comic18j-kiki.com"
+    "http://jm1404.jmcdnn.nematode.cn/a/651639?wtpQ"
   ],
   "checked": {
-    "https://comic18j-fufi.com": {
+    "http://jm1404.jmcdnn.nematode.cn/a/651639?wtpQ": {
       "safe": false,
       "ok": false,
-      "status": 301,
-      "redirect_to": "https://18comic.vip/"
-    },
-    "https://comic18j-bubu.com": {
-      "safe": false,
-      "ok": false,
-      "status": 301,
-      "redirect_to": "https://18comic.vip/"
-    },
-    "https://comic18j-kiki.com": {
-      "safe": false,
-      "ok": false,
-      "status": 301,
-      "redirect_to": "https://18comic.vip/"
+      "status": 302,
+      "redirect_to": "http://xcjm01072252.jmd289z1qq24.jmbcdntxy.scaqxj.com/client/index.html?qrbwci=2jWJ"
     }
   },
-  "updated_at": "2026-11-27T12:12:31Z"
+  "updated_at": "2026-11-30T23:22:52Z"
 }
