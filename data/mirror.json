@@ -8,16 +8,16 @@
     "https://jmcomic-zzz.org"
   ],
   "china": [
-    "https://comic18j-fufi.com"
+    "https://comic18j-momo.com"
   ],
   "flow1": [
     "https://comic18j-bubu.com"
   ],
   "flow2": [
-    "https://comic18j-kiki.com"
+    "https://comic18j-lulu.com"
   ],
   "checked": {
-    "https://comic18j-fufi.com": {
+    "https://comic18j-momo.com": {
       "safe": false,
       "ok": false,
       "status": 301,
@@ -29,12 +29,12 @@
       "status": 301,
       "redirect_to": "https://18comic.vip/"
     },
-    "https://comic18j-kiki.com": {
+    "https://comic18j-lulu.com": {
       "safe": false,
       "ok": false,
       "status": 301,
       "redirect_to": "https://18comic.vip/"
     }
   },
-  "updated_at": "2026-12-01T12:12:41Z"
+  "updated_at": "2026-12-22T14:58:38Z"
 }
