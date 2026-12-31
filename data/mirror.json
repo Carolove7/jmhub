@@ -8,7 +8,7 @@
     "https://jmcomic-zzz.org"
   ],
   "china": [
-    "https://comic18j-momo.com"
+    "https://comic18j-toto.com"
   ],
   "flow1": [
     "https://comic18j-bubu.com"
@@ -17,7 +17,7 @@
     "https://comic18j-lulu.com"
   ],
   "checked": {
-    "https://comic18j-momo.com": {
+    "https://comic18j-toto.com": {
       "safe": false,
       "ok": false,
       "status": 301,
@@ -36,5 +36,5 @@
       "redirect_to": "https://18comic.vip/"
     }
   },
-  "updated_at": "2026-12-27T20:01:18Z"
+  "updated_at": "2026-12-31T03:53:11Z"
 }
